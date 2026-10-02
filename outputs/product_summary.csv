@@ -1,0 +1,15 @@
+product_sku,tickets,refunds,replacements,product_name,family,unit_cost_inr,retail_price_inr,warranty_months
+VA-EB-PL2,3371,537,361,Pulse 2 True Wireless Earbuds,earbuds,1480,3499,12
+VA-EB-PL1,1420,194,150,Pulse True Wireless Earbuds,earbuds,1120,2499,12
+VA-SW-NX2,1180,208,113,Nexa 2 Smartwatch,watch,2450,6499,12
+VA-EB-AIR,1057,156,111,AirLite Earbuds,earbuds,760,1799,12
+VA-HP-ST3,919,156,73,Strata 3 Over-Ear Headphones,headphones,2650,6999,12
+VA-SP-MINI,773,130,66,Orbit Mini Speaker,speaker,980,2499,12
+VA-SW-FIT,615,101,54,Nexa Fit Band,watch,850,1999,12
+VA-SP-ORB,549,83,39,Orbit Smart Speaker,speaker,2300,5999,12
+VA-SW-NX1,427,69,34,Nexa Smartwatch,watch,1900,4999,12
+VA-HP-ST2,404,60,34,Strata 2 Over-Ear Headphones,headphones,2100,4999,12
+VA-NB-ARC,368,66,33,Arc Neckband,earbuds,540,1299,12
+VA-AC-CASE,275,63,14,Pulse Charging Case (spare),accessory,620,1299,6
+VA-AC-CH65,187,38,11,65W GaN Charger,accessory,610,1499,6
+VA-AC-CBL,96,20,9,USB-C Braided Cable,accessory,90,399,6

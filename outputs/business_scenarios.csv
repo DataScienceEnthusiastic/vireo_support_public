@@ -1,0 +1,8 @@
+metric,value
+Observed current-helpdesk transfer rate,14.104554865424431
+Scenario annual transfer events at 650/week,4767.339544513458
+Scenario annual transfer cost at 650/week,1454038.5610766048
+Transfer-rate reduction needed to offset ₹9 lakh/year,8.73023571636434
+Transfer events/year corresponding to ₹9 lakh,2951.0
+Observed SLA breach rate,11.098702860578987
+Scenario annual SLA credits at 650/week,1312976.5484064943

@@ -1,0 +1,227 @@
+sample_id,sample_set,ticket_id,customer_message,gold_category,prediction,prediction_confidence,confidence_band
+EVAL-0006,representative,TK-241675,[IVR transcript] hello ji pickup scheduled but no one showed up itna paisa diya hai the nexa 2 vr909327 ??,Delivery & Shipping,Returns & Refunds,0.7794422634485366,"(0.7, 0.8]"
+EVAL-0011,representative,TK-242582,"dear sir/madam, order vr887208 (my nexa 2 watch). update my shipping address. i tried editing in app. nothing changed. please advise.",Delivery & Shipping,Other / General,0.8516470469418057,"(0.8, 0.9]"
+EVAL-0013,challenge,TK-241644,"hi sir
+change of mind, please stop the shipment
+please help karo",Delivery & Shipping,Other / General,0.8370553636210207,"(0.8, 0.9]"
+EVAL-0021,representative,TK-241590,"PRODUCT: MY PULSE
+ORDER: VR884788
+PURCHASED: 26-03-2025
+ISSUE: THE AMOUNT GOT DEDUCTED AND SINCE THEN TOTAL SILENCE, NO UPDATE, NOTHING AT MY DOOR
+TRIED: CALLED THE COURIER
+EXPECTED: REFUND",Delivery & Shipping,Billing & Payments,0.9007827580453976,"(0.9, 1.0]"
+EVAL-0022,representative,TK-245823,"[IVR transcript] helo ordered the wrong colour, don't ship it",Delivery & Shipping,Other / General,0.7529996818623186,"(0.7, 0.8]"
+EVAL-0024,challenge,TK-243502,"Product: pulse 2 buds
+Order: VR889949
+Purchased: July 16
+Issue: I moved houses yesterday and the order is going to the old flat
+Tried: tried editing in app
+Expected: refund",Delivery & Shipping,Other / General,0.8312524612443871,"(0.8, 0.9]"
+EVAL-0026,challenge,TK-246883,Not what I expected from Vireo. Ordered Strata 3 last month. payment page said success. my doorstep says otherwise. I aleady checked teh tracking page daily. Escalate this to someone senior.,Delivery & Shipping,Billing & Payments,0.8155772520664385,"(0.8, 0.9]"
+EVAL-0029,representative,TK-246301,"Product: the strata 3
+Order: VR887575
+Purchased: 16/10
+Issue: paid via UPI on 16/10.  12 days. nothing.
+Tried: checked with neighbours
+Expected: replacement",Delivery & Shipping,Billing & Payments,0.8691957286411024,"(0.8, 0.9]"
+EVAL-0030,challenge,TK-245693,"please cancel, ordered by mistake - waht do i do now?",Delivery & Shipping,Other / General,0.8432057942130492,"(0.8, 0.9]"
+EVAL-0033,challenge,TK-249542,"sir ji
+orddered the wrong colour, don't ship it
+kal se
+pulse earbuds
+anyone there",Delivery & Shipping,Other / General,0.61747895010643,"(0.5, 0.7]"
+EVAL-0034,representative,TK-240493,"Order VR905351 (AirLite).  Ordered the wrong colour, don't ship it.
+How do I get this fixed?
+Thanks in advance Arjun",Delivery & Shipping,Other / General,0.6780272297377595,"(0.5, 0.7]"
+EVAL-0035,challenge,TK-253806,"This is very disappointing.  the AirLite buds purchased last month, order VR902125. I haven't received my order, payment was done on 28/05. I already checked the tracking page daily. Fix this or I am posting on twitter.",Delivery & Shipping,Billing & Payments,0.8204090921168516,"(0.8, 0.9]"
+EVAL-0036,representative,TK-247816,"hi, pulse 2 buds purchased 2 weeeks ago, ordr vr892407.  my order has not been deliverde yet. witing for your reply. awaiting response,",Delivery & Shipping,Billing & Payments,0.4146787367934629,"(-0.001, 0.5]"
+EVAL-0041,representative,TK-254658,product arrived damaged,Warranty & Repair,Delivery & Shipping,0.6623676728582266,"(0.5, 0.7]"
+EVAL-0042,representative,TK-253259,"hello
+it goes silent for a second every few minutes and comes back
+strata 2 VR908546",Audio Quality,Connectivity,0.8274665905841354,"(0.8, 0.9]"
+EVAL-0048,challenge,TK-245409,"Product: Pulse 2
+Order: VR897436
+Purchased: 12 Sep
+Issue: want to cancel my order
+Tried: tried cancel button, greyed out
+Expected: callback",Delivery & Shipping,Other / General,0.8947603674013174,"(0.8, 0.9]"
+EVAL-0056,challenge,TK-242555,[IVR transcript] hey entered wrong pincode,Delivery & Shipping,Other / General,0.5285887499719557,"(0.5, 0.7]"
+EVAL-0063,representative,TK-244085,"hello vireo, ordered pulse 2 3 weeks back.  the invoice pdf link gives a 404. please resolve asap.",Billing & Payments,Account & Login,0.4176532363647879,"(-0.001, 0.5]"
+EVAL-0065,representative,TK-247342,"To the Vireo Customer Care Team,
+
+I am writing with reference to my order of my Pulse (VR901645) placed on 15 Nov. I have been sitting at home for 3 days waiting for your courier. I have rescheduled pickup twice. I request you to look into this matter at the earliest.
+
+Yours faithfully,
+Pranav Dutta",Delivery & Shipping,Returns & Refunds,0.852974406190071,"(0.8, 0.9]"
+EVAL-0072,representative,TK-245014,"Product: my Pulse 2
+Order: VR884247
+Purchased: 28-08-2025
+Issue: the parcel looked like it was kicked here from the warehouse, and the unit has a crack
+Tried: took photos
+Expected: replacement",Warranty & Repair,Delivery & Shipping,0.7989722870250869,"(0.7, 0.8]"
+EVAL-0073,representative,TK-245700,"Dear Sir/Madam,
+
+I am wrriting with reference to my order of Pulse2 (VR893032) placed on 25-09-2025. Please cancel, ordreed by mistake. I HAVE TRIED CANCEL BUTTON, GREYED OUT. I request you to process a refund to my origginal payment method.
+
+Regards,
+Aarav Qureshi",Delivery & Shipping,Other / General,0.7696665931553363,"(0.7, 0.8]"
+EVAL-0074,challenge,TK-248822,"[IVR transcript] Honestly regretting this purchase.  Bought my Nexa around December 24 from Flipkart. change of mind, pls stop the shipment. I already tried cancel button, greyed out. This is the last time I buy from you.",Delivery & Shipping,Other / General,0.7645945048377718,"(0.7, 0.8]"
+EVAL-0087,challenge,TK-248779,"5 days since payment, you have no idea where it is & neither do I",Delivery & Shipping,Billing & Payments,0.8905967374500469,"(0.8, 0.9]"
+EVAL-0090,representative,TK-250657,Really frustrating.  This is regarding my Pules 2. I have been sitting at home for 3 days waiting for ur courier. I already reschduled pickup twice. This is the last time I buy from u.,Delivery & Shipping,Returns & Refunds,0.9156300557092866,"(0.9, 1.0]"
+EVAL-0092,challenge,TK-247391,"Dear Sir/Madam,
+
+I am writnig with reference to my order of Pulse2 placed on 08 Nov. Want to cnacel my order. I hvae tried cancel button, greyed out. I request you to kindly arrange a replacement.
+
+Yours faithfully,
+Vihaan Pawar
+Noda",Delivery & Shipping,Other / General,0.6574809864534731,"(0.5, 0.7]"
+EVAL-0097,representative,TK-245370,payment successful but order not delivered,Delivery & Shipping,Billing & Payments,0.9954720796385332,"(0.9, 1.0]"
+EVAL-0101,representative,TK-244248,"I have been a loyal customer & this is how u treat me. I bought the Nexa 2 on 04 Aug. money gone from account, item not w/ me, 16 days. I ALREADY CHECKED W/ NEIGHBOURS. This is the last time I buy from u",Delivery & Shipping,Billing & Payments,0.6336684774141319,"(0.5, 0.7]"
+EVAL-0107,representative,TK-242402,want to cancel my order,Delivery & Shipping,Other / General,0.922709447747176,"(0.9, 1.0]"
+EVAL-0114,challenge,TK-254168,"Dear Sir/Madam,
+
+I am writing with reference to my order of my Pulse (VR886694) placed on 09 Jun. Update my shipping address. I have tried editing in app. I request you to kindly arrange a replacement.
+
+Sincerely,
+Lobsang Reddy
+Mumbai",Delivery & Shipping,Other / General,0.8241907654389518,"(0.8, 0.9]"
+EVAL-0119,representative,TK-249566,"to the vireo customer care team,
+
+i am writing with reference to my order of pulse 2 (vr906744) placed on 11-01-2026. paid, confirmed, then nothing. 6 days and counting. i have checked the tracking page daily. i request you to look into this matter at the earliest.
+
+sincerely,
+zaid jain",Delivery & Shipping,Billing & Payments,0.7334224012509242,"(0.7, 0.8]"
+EVAL-0121,representative,TK-241134,"PRODUCT: YOUR CHARGER
+ORDER: VR895336
+PURCHASED: 06-03-2025
+ISSUE: THERE'S A DENT ON THE CASE STRAIGHT OUT OF THE BOX
+TRIED: REFUSED NOTHING AS I DIDN'T NOTICE TILL LATER
+EXPECTED: FIX",Warranty & Repair,Delivery & Shipping,0.6300903950292903,"(0.5, 0.7]"
+EVAL-0122,representative,TK-251102,"product: pulse 2
+order: vr900430
+purchased: 28-02-2026
+issue: order not delivered, tracking not updating
+tried: checked with neighbours
+expected: fix",Delivery & Shipping,Billing & Payments,0.4344901972546536,"(-0.001, 0.5]"
+EVAL-0130,representative,TK-247793,"hi there, pulse 2 buds purchased around diwali, order vr886216. typo in the flat number, courier will never find it. i tried editing in app. nothing changed. not what i expected from vireo. i want my money back. awaiting response,",Delivery & Shipping,Other / General,0.8100671334770485,"(0.8, 0.9]"
+EVAL-0134,challenge,TK-252447,"Hey, I bought my Orbit on April 18.  Paid but package not delivered even after 13 days. Can someone fix this? Please rvert Prya Jadhav",Delivery & Shipping,Billing & Payments,0.7685749678663908,"(0.7, 0.8]"
+EVAL-0136,challenge,TK-254234,want to cancel my order. VR898873. please help,Delivery & Shipping,Other / General,0.9152812769165452,"(0.9, 1.0]"
+EVAL-0138,representative,TK-244541,i bought pulse earbuds on july 26. the sound stutters whenever my phone is in my pocket. i turned off wifi. i want a replacement. please revert lakshmi kumar,Audio Quality,Connectivity,0.8742180469423966,"(0.8, 0.9]"
+EVAL-0139,representative,TK-252241,"please cancel, ordered by mistake
+VR908064",Delivery & Shipping,Other / General,0.9243810315195934,"(0.9, 1.0]"
+EVAL-0141,challenge,TK-251847,"dear sir/madam, i bought teh strrata 3 on macrh 29. paid, confirmed, then nothing. 9 days and counting. what do i do now? rgds suresh sandhu",Delivery & Shipping,Billing & Payments,0.6262506628838364,"(0.5, 0.7]"
+EVAL-0143,challenge,TK-244106,[IVR transcript] I bought my Nexa 2 watch on 04/08.  Entered wrong pincode. I tried editing in app. Please resolve asap,Delivery & Shipping,Other / General,0.58446875207284,"(0.5, 0.7]"
+EVAL-0154,challenge,TK-241935,"ordered the wrong colour, don't ship it - what do i do now?",Delivery & Shipping,Other / General,0.8290617444030635,"(0.8, 0.9]"
+EVAL-0169,representative,TK-241529,"hello vireo,
+ordered my orbit a month ago.  the sound stutters whenever my phone is in my pocket.
+i kept phone in hand.
+honestly regretting this purchase.
+i want a replacement.
+regards ishaan",Audio Quality,Connectivity,0.8993401198006127,"(0.8, 0.9]"
+EVAL-0181,representative,TK-252800,"[IVR transcript] Really frustrating. Ordered teh neckband a montth ago. I have been sitting at home for 3 days waiting for your courier. I already called courier. I want a replacement or refund, nothing else.",Delivery & Shipping,Returns & Refunds,0.9100385395605564,"(0.9, 1.0]"
+EVAL-0184,representative,TK-247742,"Dear Sir/Madam,
+
+I am writing with reference to my order of my Strata 3 headphones (VR891024) placed on 15-11-2025. Paymnt page said success. my doorstep says otherwise. I have called the courier. I request you to process a refund to my original payment method.
+
+Sincerely,
+Vihaan Rathore",Delivery & Shipping,Billing & Payments,0.6118306792844068,"(0.5, 0.7]"
+EVAL-0187,challenge,TK-246732,"very poor quality. this is regarding my pulse 2. want to cancel my order. i already tried cancel button, greyed out. i want a replacemet or refund, nothing else.",Delivery & Shipping,Other / General,0.8729520748490294,"(0.8, 0.9]"
+EVAL-0193,representative,TK-247128,"Very poor quality. This is regarding Pulse 2. typo in the flat number, courier will never find it. I already tried editing in app. Escalate this to someone senior.",Delivery & Shipping,Other / General,0.9109356844363262,"(0.9, 1.0]"
+EVAL-0197,representative,TK-242346,"Dear Sir/Madam,
+
+I am writing with reference to my order of the AirLite buds placed on 01-05-2025. Rs debited on 01/05, still empty handed. I have called the courier. I request you to kindly arrange a replacement.
+
+Yours faithfully,
+Aadhya Joshi",Delivery & Shipping,Billing & Payments,0.5807678535140319,"(0.5, 0.7]"
+EVAL-0204,challenge,TK-243243,update my shipping address,Delivery & Shipping,Other / General,0.9374008026171576,"(0.9, 1.0]"
+EVAL-0207,challenge,TK-254491,"Hello,
+Got the Nexa 2 frmo vireo.in 3 weeks back. Please cancel, ordered by mistake.
+I tried cancel button, greyed out. Ntohing changed.
+I want a replacement.",Delivery & Shipping,Other / General,0.9258969300518656,"(0.9, 1.0]"
+EVAL-0213,challenge,TK-245963,"Dear Sir/Madam,
+
+I am writing with reference to my order of your charger placed on August 27. THERE'S A DENT ON THE CASE STRAIGHT OUT OF THE BOX. I have refused nothing as I didn't notice till later. I request you to process a refund to my original payment method.
+
+Sincerely,
+Vihaan Mathew
+Lucknow",Warranty & Repair,Delivery & Shipping,0.6046225861353953,"(0.5, 0.7]"
+EVAL-0216,challenge,TK-249691,"Hi Vireo support, Bought the Nexa 2 around 18/01 from Amazon. Entered wrong pincode. How do I get this fixed? Thanks in advance, Saanvi",Delivery & Shipping,Other / General,0.3799708424062222,"(-0.001, 0.5]"
+EVAL-0223,representative,TK-250571,"HI TEAM, BOUGHT PULSE2 AROUND 15 FEB FROM VIREO.IN. Money went out of my account 10 days ago and I have nothing in hand. Please call me on my registered number.",Delivery & Shipping,Billing & Payments,0.5388547872925368,"(0.5, 0.7]"
+EVAL-0227,challenge,TK-245675,"update my shipping address, can someone fix this?",Delivery & Shipping,Other / General,0.874371505084799,"(0.8, 0.9]"
+EVAL-0229,challenge,TK-240324,"hi team,
+i bought strata 3 on 02/01. my son ordered this without asking, please reverse.
+i tried cancel button, greyed out. nothing changed.
+please help.
+regards,",Delivery & Shipping,Other / General,0.817352914639393,"(0.8, 0.9]"
+EVAL-0235,representative,TK-245279,nobody came for the pickup,Delivery & Shipping,Returns & Refunds,0.978129100529982,"(0.9, 1.0]"
+EVAL-0243,representative,TK-244037,"hello, i bought my orbit on 06/08. my son ordered this wtihout asking, pls reverse. i tried cancel button, greyed out. kindly look into it",Delivery & Shipping,Other / General,0.7897733231303163,"(0.7, 0.8]"
+EVAL-0246,representative,TK-243197,"Hey, Got pulse 1 from vireo.in last week. The parcel looked like it was kicked here from the warehouse, and the unit has a crack. Need this sortde this week. Thanks & regards, Amit",Warranty & Repair,Delivery & Shipping,0.6557813229440326,"(0.5, 0.7]"
+EVAL-0247,challenge,TK-253257,"I haave been a loyal customer and this is how u treat me.  Ordered Pulse2 in May. need to change delivery address. I already tried editing in app. I want a replacement or refund, nothing else.",Delivery & Shipping,Other / General,0.7866744745268159,"(0.7, 0.8]"
+EVAL-0252,challenge,TK-242140,"Dear Sir/Madam,
+
+I am writing with reference to my order of Pulse 2 placed on 28-12-2025. Change of mind, please stop the shipment. I have tried cancel button, greyed out. I request u to kindly arrange a replacement.
+
+Yours faithfully,
+Ramesh Singh",Delivery & Shipping,Other / General,0.8844737406966291,"(0.8, 0.9]"
+EVAL-0258,challenge,TK-243771,"hello ji
+please cancel, ordered by mistake
+3 weeks back se
+hello??",Delivery & Shipping,Other / General,0.7513899285353954,"(0.7, 0.8]"
+EVAL-0259,challenge,TK-245877,"[IVR transcript] Hey, Got the mini speaker from vireo.in in October.  I moved houses yesterday and the order is going to the old flat. I tried editing in app. Waiting for your reply. Rgds, Amit Siddiqui",Delivery & Shipping,Other / General,0.7759926500208097,"(0.7, 0.8]"
+EVAL-0260,representative,TK-246013,"bhai
+pickup scheduled but no one showed up
+itna paisa diyya hai
+anyone there",Delivery & Shipping,Returns & Refunds,0.886636996749637,"(0.8, 0.9]"
+EVAL-0261,challenge,TK-253942,"product: pulse2
+order: vr898061
+purchased: 05/06
+issue: typo in the flat number, courier will never find it
+tried: tried editing in app
+expected: refund",Delivery & Shipping,Other / General,0.8316124340399182,"(0.8, 0.9]"
+EVAL-0265,challenge,TK-248508,"Hi there,
+Order VR908541 (the mini speaker).  There's a dent on the case straight out of the box.
+I refused nothing as I didn't notice till later.
+What do I do now?",Warranty & Repair,Delivery & Shipping,0.81020147757082,"(0.8, 0.9]"
+EVAL-0267,challenge,TK-252057,"team,
+entered wrong pincode
+abhi tak kuch nahi hua
+pls reply",Delivery & Shipping,Other / General,0.4500567955673077,"(-0.001, 0.5]"
+EVAL-0271,representative,TK-242801,"hello
+the app said pickup today, that was on 16-05-2025
+hello??",Delivery & Shipping,Returns & Refunds,0.8485848620833858,"(0.8, 0.9]"
+EVAL-0273,challenge,TK-240590,[IVR transcript] Very poor quality. This is regarding airlite earbuds. entered wrong pincode. I already tried editing in app. Refund. Now.,Delivery & Shipping,Other / General,0.7684236002177991,"(0.7, 0.8]"
+EVAL-0287,representative,TK-247700,"i am losing patience. this is regarding the airlite buds. your site took the money happily, the box never came. i already checked with neighbours. refund. now.",Delivery & Shipping,Billing & Payments,0.8614458495394957,"(0.8, 0.9]"
+EVAL-0288,challenge,TK-247670,"To the Vireo Customer Care Team,
+
+I am wrriting with reference to my order of the Pulse 2 earbuds (VR886597) placed on 23-11-2025. Payment successful but order not delivered. I have checked the tracking page daily. I request you to look into this matter at the earliest.
+
+Regards,
+Siddharth Singh
+Vadodara",Delivery & Shipping,Billing & Payments,0.7638506739228396,"(0.7, 0.8]"
+EVAL-0290,challenge,TK-251681,"Not what I expected from Vireo. Got Stata 3 fom vireo.in recently. please cancel, ordered by mistake. I already tried cancel button, greyed out. I want a replacement or refund, nothing else",Delivery & Shipping,Other / General,0.8389594241035774,"(0.8, 0.9]"
+EVAL-0297,representative,TK-243603,"want to cancel my order
+i want my money back",Delivery & Shipping,Other / General,0.8391128041198561,"(0.8, 0.9]"
+EVAL-0301,representative,TK-247834,"Dear Sir/Madam,
+
+I am writing with reference to my order of the Pulse 2 earbuds placed on 28/11. Your ad said 20% off and the cart says full price. I have tried in caps. I request you to kindly arrange a replacement.
+
+Regards,
+Aarav Mukherjee
+Coimbatore",Billing & Payments,Product Enquiry,0.4423240677445005,"(-0.001, 0.5]"
+EVAL-0304,challenge,TK-251205,"hi vireo support,
+got pulse 2 from vireo.in 2 weeks ago. i haven't received my order, payment was done on 11 mar.
+i called the courier. nothing changed.
+i have been a loyal customer and this is how you treat me.
+i want my money back.
+rgds, farah",Delivery & Shipping,Billing & Payments,0.7149163624915097,"(0.7, 0.8]"
+EVAL-0306,representative,TK-253671,"hi
+nbody came for the pickup
+the mini speaker
+urgent",Delivery & Shipping,Returns & Refunds,0.850805117525891,"(0.8, 0.9]"
+EVAL-0308,representative,TK-244626,"hii
+cancel order 
+hello??",Delivery & Shipping,Other / General,0.805547261776225,"(0.8, 0.9]"
+EVAL-0309,challenge,TK-245220,"hello
+my order has not been deliered yet",Delivery & Shipping,Billing & Payments,0.4878525360088812,"(-0.001, 0.5]"
+EVAL-0321,representative,TK-245682,need to change delivery adress - pleaes resolve asap,Delivery & Shipping,Other / General,0.654918033970193,"(0.5, 0.7]"
+EVAL-0322,representative,TK-244815,"very poor quality. this is regarding orbit mini. 9 days since payment, you have no idea where it is and neither do i. i already checked with neighbours. i want a replacement or refund, nothing else.",Delivery & Shipping,Billing & Payments,0.8671683283958576,"(0.8, 0.9]"

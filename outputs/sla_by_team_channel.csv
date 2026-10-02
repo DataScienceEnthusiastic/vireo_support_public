@@ -1,0 +1,21 @@
+assigned_team,channel,tickets,breaches,breach_rate_pct,median_response_minutes
+Billing,chat,1289,353,27.3855702094647,6.0
+Billing,email,657,84,12.785388127853881,158.0
+Billing,social,250,21,8.4,68.5
+Billing,voice,229,19,8.296943231441048,36.0
+Chat Frontline,chat,2500,181,7.24,4.0
+Chat Frontline,social,530,45,8.49056603773585,69.0
+Email Frontline,email,1807,198,10.957387935805201,161.0
+Escalations & Warranty,chat,231,12,5.194805194805195,4.0
+Escalations & Warranty,email,166,24,14.457831325301203,177.5
+Escalations & Warranty,social,43,3,6.976744186046512,78.0
+Escalations & Warranty,voice,85,4,4.705882352941177,38.0
+Logistics,chat,805,84,10.434782608695652,4.0
+Logistics,email,581,71,12.220309810671257,157.0
+Logistics,social,206,17,8.25242718446602,68.0
+Logistics,voice,313,12,3.8338658146964857,32.0
+Returns Desk,chat,465,46,9.89247311827957,4.0
+Returns Desk,email,316,51,16.139240506329113,169.0
+Returns Desk,social,93,3,3.225806451612903,49.0
+Returns Desk,voice,175,13,7.428571428571429,34.0
+Voice Frontline,voice,900,51,5.666666666666666,33.0

@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "description": "Deterministic routing rules applied after category prediction. ML predicts category; rules map category + channel to owning team.",
+  "channel_frontline": {
+    "chat": "Chat Frontline",
+    "email": "Email Frontline",
+    "voice": "Voice Frontline",
+    "social": "Chat Frontline"
+  },
+  "category_team": {
+    "Billing & Payments": "Billing",
+    "Delivery & Shipping": "Logistics",
+    "Returns & Refunds": "Returns Desk",
+    "Warranty & Repair": "Escalations & Warranty"
+  },
+  "frontline_categories": [
+    "Connectivity",
+    "Charging & Battery",
+    "App & Firmware",
+    "Product Enquiry",
+    "Audio Quality",
+    "Account & Login",
+    "Other / General"
+  ]
+}

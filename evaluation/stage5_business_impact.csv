@@ -1,0 +1,7 @@
+scenario,metric,baseline_exposure_inr,assumed_reduction,illustrative_cost_avoidance_inr
+5% transfer-event reduction,internal_transfer_cost,396195,0.05,19809.75
+10% transfer-event reduction,internal_transfer_cost,396195,0.1,39619.5
+20% transfer-event reduction,internal_transfer_cost,396195,0.2,79239.0
+5% SLA-breach reduction,sla_breach_credits,452200,0.05,22610.0
+10% SLA-breach reduction,sla_breach_credits,452200,0.1,45220.0
+20% SLA-breach reduction,sla_breach_credits,452200,0.2,90440.0

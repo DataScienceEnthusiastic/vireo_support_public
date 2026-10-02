@@ -1,0 +1,66 @@
+{
+  "stage": "4",
+  "purpose": "Targeted error analysis and candidate model comparison before final classifier selection.",
+  "input_field": "customer_message",
+  "training_label_source": "historical category normalized Other -> Other / General",
+  "benchmark_exclusion": "Exclude all benchmark ticket_ids from training.",
+  "cv": {
+    "method": "StratifiedKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42,
+    "selection_metric": "macro_f1",
+    "tie_breaker": "accuracy"
+  },
+  "candidates": [
+    {
+      "name": "word_tfidf_logistic_v1",
+      "family": "word_tfidf_logistic",
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_features": 60000,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "class_weight": "balanced",
+        "max_iter": 1000
+      }
+    },
+    {
+      "name": "char_wb_tfidf_logistic_v2",
+      "family": "char_wb_tfidf_logistic",
+      "params": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 30000,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "class_weight": "balanced",
+        "max_iter": 500
+      }
+    },
+    {
+      "name": "word_tfidf_linearsvc_v3",
+      "family": "word_tfidf_linearsvc",
+      "params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_features": 60000,
+        "sublinear_tf": true,
+        "C": 1.0,
+        "class_weight": "balanced"
+      }
+    }
+  ],
+  "note": "Stage 4 candidate selection must use cross-validation on the non-benchmark training set. Benchmark results should be treated as a development/holdout report only after candidate selection."
+}

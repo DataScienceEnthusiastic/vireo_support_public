@@ -1,0 +1,9 @@
+{
+  "stage": 4,
+  "training_rows": 11316,
+  "benchmark_rows": 325,
+  "benchmark_ticket_overlap_in_training": 0,
+  "selected_model": "word_tfidf_logistic_v1",
+  "cv_folds": 3,
+  "benchmark_labels_note": "AI-assisted provisional labels pending human review"
+}

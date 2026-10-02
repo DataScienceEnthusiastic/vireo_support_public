@@ -1,0 +1,8 @@
+actual,predicted,error_count
+Delivery & Shipping,Other / General,38
+Delivery & Shipping,Billing & Payments,20
+Delivery & Shipping,Returns & Refunds,8
+Warranty & Repair,Delivery & Shipping,6
+Audio Quality,Connectivity,3
+Billing & Payments,Product Enquiry,1
+Billing & Payments,Account & Login,1

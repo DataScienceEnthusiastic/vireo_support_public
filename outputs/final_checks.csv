@@ -1,0 +1,12 @@
+check,passed
+Primary ticket key unique,True
+Required analysis window created,True
+Timestamp columns are timezone-aware,True
+No first-response-before-created rows,True
+No resolved-before-created rows (analysis window),True
+No negative handle times in resolved tickets,True
+No unmatched customer IDs,True
+No unmatched product SKUs,True
+No unmatched explicit order IDs,True
+No unmatched agent IDs,True
+No unresolved historical roster matches,True

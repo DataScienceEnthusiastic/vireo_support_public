@@ -1,0 +1,81 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Secrets / local config
+# =========================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.crt
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Private Vireo task data
+# Keep only the public placeholder README.
+# =========================
+data/*
+!data/README.md
+
+# =========================
+# Sensitive/private evaluation artifacts
+# These should not be published accidentally.
+# =========================
+evaluation/benchmark*
+evaluation/*_predictions.csv
+evaluation/*_errors.csv
+evaluation/*_routing_simulation.csv
+evaluation/*_audit*
+evaluation/*.jsonl
+
+# =========================
+# Local logs / temporary files
+# =========================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# =========================
+# Streamlit local secrets/config
+# =========================
+.streamlit/*
+!.streamlit/config.toml
+
+# =========================
+# Model artifacts are intentionally NOT ignored.
+# =========================

@@ -1,0 +1,34 @@
+{
+  "raw_rows": 11780,
+  "analysis_window_rows": 11641,
+  "benchmark_rows": 325,
+  "training_rows": 11316,
+  "benchmark_columns": [
+    "sample_id",
+    "sample_set",
+    "ticket_id",
+    "channel",
+    "customer_message",
+    "gold_category",
+    "label_confidence",
+    "adjudication_needed",
+    "notes"
+  ],
+  "representative_accuracy": 0.836,
+  "challenge_accuracy": 0.52,
+  "all_accuracy": 0.7630769230769231,
+  "errors": 77,
+  "model_classes": [
+    "Account & Login",
+    "App & Firmware",
+    "Audio Quality",
+    "Billing & Payments",
+    "Charging & Battery",
+    "Connectivity",
+    "Delivery & Shipping",
+    "Other / General",
+    "Product Enquiry",
+    "Returns & Refunds",
+    "Warranty & Repair"
+  ]
+}

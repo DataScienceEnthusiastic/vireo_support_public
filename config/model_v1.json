@@ -1,0 +1,34 @@
+{
+  "version": "v1",
+  "task": "intake ticket category classification",
+  "input_column": "customer_message",
+  "training_label_column": "category",
+  "gold_label_column": "gold_category",
+  "date_column": "created_at",
+  "analysis_window": {
+    "start": "2025-01-01",
+    "end": "2026-06-30"
+  },
+  "label_normalization": {
+    "Other": "Other / General"
+  },
+  "benchmark_exclusion": "exclude all benchmark ticket_ids from training",
+  "vectorizer": {
+    "type": "TfidfVectorizer",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 60000,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "type": "LogisticRegression",
+    "C": 2.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "random_state": 42
+}

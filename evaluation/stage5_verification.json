@@ -1,0 +1,15 @@
+{
+  "stage": 5,
+  "model_artifact_exists": true,
+  "benchmark_rows": 325,
+  "benchmark_ticket_overlap_in_training": 0,
+  "confidence_threshold_rows": 20,
+  "guardrail_mode": "assist_only",
+  "selected_threshold": null,
+  "historical_analysis_rows": 11641,
+  "known_transfer_events": 1299,
+  "sla_breaches": 1292,
+  "routing_divergence_rows": 1191,
+  "business_scenarios": 6,
+  "benchmark_labels_note": "Use human-reviewed frozen benchmark for final submission metrics."
+}

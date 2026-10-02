@@ -1,0 +1,96 @@
+{
+  "taxonomy_name": "Vireo Support Intent Taxonomy",
+  "version": "1.0",
+  "status": "provisional_for_human_validation",
+  "classification_unit": "primary customer intent at ticket intake",
+  "model_input": [
+    "customer_message",
+    "channel"
+  ],
+  "excluded_from_intake_classifier": [
+    "agent_notes",
+    "refund_amount_inr",
+    "replacement_issued",
+    "resolved_at",
+    "resolver_team",
+    "transfers"
+  ],
+  "reason_for_exclusion": "These fields are created or known after intake and could leak resolution information into an intake-time classifier.",
+  "fallback_category": "Other / General",
+  "categories": [
+    {
+      "name": "Billing & Payments",
+      "definition": "Payment, invoice, GST invoice, payment gateway, failed or duplicate payment, payment debited without order confirmation, price/coupon adjustment, or billing account charges.",
+      "routing_reference": "Billing owns payments, invoices and payment-gateway queries.",
+      "boundary_rule": "Do not use for missing delivery or post-return refund processing when the customer's actual intent is delivery or return/refund handling."
+    },
+    {
+      "name": "Delivery & Shipping",
+      "definition": "Delivery status, tracking, shipment not received, delayed/lost/damaged-in-transit delivery, wrong item received from shipment, reshipment, or delivery/address-change issues.",
+      "routing_reference": "Logistics owns delivery, tracking and reshipment.",
+      "boundary_rule": "A customer mentioning payment does not make it Billing if the actual request is that an order has not arrived."
+    },
+    {
+      "name": "Returns & Refunds",
+      "definition": "Return pickup, return status, refund pending/credited, refund processing, return-related questions, or post-return refund handling.",
+      "routing_reference": "Returns Desk owns return pickups and refund processing.",
+      "boundary_rule": "Do not use merely because a customer asks for a replacement; classify the underlying issue."
+    },
+    {
+      "name": "Connectivity",
+      "definition": "Bluetooth pairing, device discovery, connection drops, intermittent connectivity, or related connection setup failures.",
+      "routing_reference": "Tier 1 frontline teams own first-contact product queries; routing varies by channel.",
+      "boundary_rule": "If the primary issue is battery/charging, audio output, app/firmware, account/login, or warranty/RMA, use that more specific category."
+    },
+    {
+      "name": "Charging & Battery",
+      "definition": "Charging failures, charging-case problems, battery drain, poor battery life, charging indicators, or battery-related power issues.",
+      "routing_reference": "Tier 1 frontline teams own first-contact product queries; routing varies by channel.",
+      "boundary_rule": "A requested replacement does not change the category when the underlying issue is charging or battery."
+    },
+    {
+      "name": "App & Firmware",
+      "definition": "Mobile app crashes, app/device software issues, firmware update failures, update hangs, software rollout problems, or app login flow issues that are not account credentials/OTP problems.",
+      "routing_reference": "Tier 1 frontline teams own first-contact product queries; routing varies by channel.",
+      "boundary_rule": "Pure account/login/OTP problems belong to Account & Login."
+    },
+    {
+      "name": "Product Enquiry",
+      "definition": "Pre-sales or informational questions about product specifications, compatibility, supported devices, features, or expected product behavior before/without a specific fault.",
+      "routing_reference": "Tier 1 frontline teams own general and product queries.",
+      "boundary_rule": "A malfunction should be classified by the malfunction category rather than Product Enquiry."
+    },
+    {
+      "name": "Audio Quality",
+      "definition": "No audio, one-sided audio, distortion, static, poor microphone quality, or other sound-quality/output issues.",
+      "routing_reference": "Tier 1 frontline teams own first-contact product queries; severe hardware cases may later escalate.",
+      "boundary_rule": "A connection drop belongs to Connectivity unless the primary complaint is sound quality."
+    },
+    {
+      "name": "Warranty & Repair",
+      "definition": "Warranty claims, RMA/service-centre status, repair status, warranty replacement approval, or escalated hardware cases that are explicitly warranty/service related.",
+      "routing_reference": "Escalations & Warranty owns warranty claims, RMA and escalated hardware cases.",
+      "boundary_rule": "An ordinary product fault without explicit warranty/RMA/service context can remain in the more specific fault category until escalation is actually requested or indicated at intake."
+    },
+    {
+      "name": "Account & Login",
+      "definition": "Unable to log in, OTP not received, account locked, phone/account access, or other account-authentication problems.",
+      "routing_reference": "Tier 1 frontline teams own first-contact account queries.",
+      "boundary_rule": "Use this for account access/authentication rather than app crashes or firmware issues."
+    },
+    {
+      "name": "Other / General",
+      "definition": "The message cannot be confidently assigned to one of the specific operational categories above from information available at intake, including genuinely general or unresolved intents.",
+      "routing_reference": "Use as a conservative fallback when evidence is insufficient.",
+      "boundary_rule": "Do not use as a convenience bucket when a specific category is supported by the message."
+    }
+  ],
+  "labeling_principles": [
+    "Assign one primary intent only.",
+    "Label from the customer message as it would be known at intake.",
+    "Use channel only as contextual information, not as the primary determinant of intent.",
+    "Ignore the existing category when deciding the human gold label.",
+    "Do not use agent notes to create the gold label; they may only be consulted later for adjudicating an otherwise ambiguous case.",
+    "If evidence is insufficient, use Other / General rather than guessing."
+  ]
+}
