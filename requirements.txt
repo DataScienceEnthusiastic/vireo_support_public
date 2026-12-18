@@ -1,0 +1,11 @@
+# Full dependency set for the Streamlit demo and notebooks.
+# Flattened from the stage chain: requirements-stage5.txt
+#   -> requirements-stage4.txt -> requirements-stage3.txt
+# The stage files are kept for reproducibility of each project stage.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+nbformat>=5.9
+matplotlib>=3.7
+streamlit>=1.38

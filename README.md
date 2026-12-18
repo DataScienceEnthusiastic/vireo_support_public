@@ -444,4 +444,10 @@ The private pack contains raw support tickets, customer/agent information, and i
 
 This repository was created as a take-home project for evaluation.
 
-The included implementation is provided for review and demonstration. The original Vireo task data and internal materials are not part of this public repository.
+The code in this repository is released under the [MIT License](LICENSE). The original Vireo task data and internal materials are not part of this public repository and are not covered by that license.
+
+---
+
+## Author
+
+**Uday Vijay Diware** — [GitHub](https://github.com/DataScienceEnthusiastic) · [LinkedIn](https://www.linkedin.com/in/uday-diware) · udaydiware@gmail.com
