@@ -1,0 +1,27 @@
+name: CI
+
+"on":
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Compile all source files
+        run: python -m compileall -q src app
+      - name: Smoke-import core modules (no data files required)
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "src")
+          import audit_logger, guardrails, inference, routing, stage4_utils, text_classifier
+          print("core modules import OK")
+          PY
